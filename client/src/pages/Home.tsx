@@ -202,21 +202,45 @@ export default function Home() {
           </div>
           
           <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <div className="p-8 rounded-2xl bg-white/5 border border-white/10">
+            <div className="p-8 rounded-2xl bg-white/[0.03] border border-white/10">
               <h3 className="text-xl font-bold mb-8 text-white">Without ProConnect</h3>
               <ul className="space-y-6">
                 <li className="flex items-start gap-4 text-gray-400">
-                  <X className="w-5 h-5 text-red-500 mt-1 shrink-0" />
+                  <X className="w-5 h-5 text-gray-500 mt-0.5 shrink-0" />
                   <span>Send countless DMs that get ignored or marked as spam</span>
+                </li>
+                <li className="flex items-start gap-4 text-gray-400">
+                  <X className="w-5 h-5 text-gray-500 mt-0.5 shrink-0" />
+                  <span>No way to verify you're talking to the real person</span>
+                </li>
+                <li className="flex items-start gap-4 text-gray-400">
+                  <X className="w-5 h-5 text-gray-500 mt-0.5 shrink-0" />
+                  <span>Waste time with fake accounts and imposters</span>
+                </li>
+                <li className="flex items-start gap-4 text-gray-400">
+                  <X className="w-5 h-5 text-gray-500 mt-0.5 shrink-0" />
+                  <span>No guarantee of response or commitment</span>
                 </li>
               </ul>
             </div>
-            <div className="p-8 rounded-2xl bg-primary/5 border border-primary/20">
+            <div className="p-8 rounded-2xl bg-primary/[0.03] border border-primary/30">
               <h3 className="text-xl font-bold mb-8 text-white">With ProConnect</h3>
               <ul className="space-y-6">
                 <li className="flex items-start gap-4 text-white">
-                  <CheckCircle2 className="w-5 h-5 text-primary mt-1 shrink-0" />
-                  <span>Get only verified conversations with profile owners</span>
+                  <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                  <span>Get only <strong>verified conversations</strong> with profile owners</span>
+                </li>
+                <li className="flex items-start gap-4 text-white">
+                  <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                  <span><strong>Bio verification</strong> proves they control the account</span>
+                </li>
+                <li className="flex items-start gap-4 text-white">
+                  <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                  <span><strong>Crypto escrow</strong> ensures commitment from both parties</span>
+                </li>
+                <li className="flex items-start gap-4 text-white">
+                  <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                  <span><strong>Scheduled sessions</strong> with secure chat or video</span>
                 </li>
               </ul>
             </div>
